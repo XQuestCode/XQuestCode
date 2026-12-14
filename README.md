@@ -25,6 +25,14 @@ const aditya = {
 💼 Available for **freelance work** and **interesting collaborations**  
 ⚡ Fun fact: When I'm not coding, you'll find me playing football or gaming
 
+## 🏋️ Featured: Liftboard
+
+**[Liftboard](https://liftboard.xquest.dev)** is a free, open-source workout tracker, food diary and weekly friends leaderboard that **Claude, ChatGPT or Gemini can run for you** over MCP, with a Discord bot and an installable web app.
+
+[![Liftboard](https://raw.githubusercontent.com/XQuestCode/liftboard/xquest/frontend/public/og-image.png)](https://liftboard.xquest.dev)
+
+[Open Liftboard](https://liftboard.xquest.dev) · [Source](https://github.com/XQuestCode/liftboard) · [Discord](https://discord.gg/5zGUgKpjDf)
+
 ---
 ## Skills </h2>
 
